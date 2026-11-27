@@ -1,0 +1,10 @@
+[project]
+name = "amqpv"
+version = "0.1.0"
+description = "Virtual host scoped AMQP permission checks"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
